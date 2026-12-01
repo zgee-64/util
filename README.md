@@ -8,6 +8,7 @@ Just a list of web utilitis for me
 ### [Rasp Connect](https://connect.raspberrypi.com/sign-in)
 ### [News](https://meinungsmache.de/)
 ### [Podcast](https://www.podcast.de/)
+### [Writing Correction](https://www.duden.de/rechtschreibpruefung-online)
 ### [Wiki](https://www.wikipedia.org/)
 ### [Link Shortener](https://ha.mr/)
 ### [File Converter](https://p2r3.github.io/convert/)
