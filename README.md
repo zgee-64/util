@@ -15,5 +15,4 @@ Just a list of web utilitis for me
 ### [QR Generator](https://zingl.github.io/index.html)
 ### [Ticket](https://abo.ride-ticketing.de/app/login?partnerId=314b344c625d1f94960f4ac74ccb3483)
 ### [Drive](https://account.proton.me/drive)
-### [Video App](https://newpipe.net/)
-### [Android Apps](https://f-droid.org/)
+
